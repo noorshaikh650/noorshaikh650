@@ -1,7 +1,7 @@
 name: Refresh profile
 on:
   push:
-    paths: ['README.md', '.github/workflows/profile.yml', 'activity.py', 'test_activity.py', 'batch_cost.py', 'test_batch_cost.py', 'assets/mumbai.svg']
+    paths: ['README.md', '.github/workflows/profile.yml', 'activity.py', 'test_activity.py', 'assets/mumbai.svg']
   schedule:
     - cron: '23 1 * * *'
   workflow_dispatch:
@@ -15,10 +15,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - name: Check profile and batch calculator
-        run: |
-          python3 -m unittest -v
-          python3 batch_cost.py 1000 12 8 10
+      - name: Check profile
+        run: python3 -m unittest -v
       - name: Build public activity card
         env:
           GH_TOKEN: ${{ github.token }}
