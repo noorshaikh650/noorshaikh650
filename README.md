@@ -23,7 +23,7 @@ I’m building a web and mobile app to follow an order from the workshop floor t
 `Next.js` · `React Native` · `Turso`
 
 **[noorshaikh.in](https://www.noorshaikh.in/)** · Personal website<br>
-I built my portfolio and [blog](https://www.noorshaikh.in/blog) with Next.js. I keep a [Now page](https://www.noorshaikh.in/now) for what I’m learning, building and reading.
+I built my portfolio and [blog](https://www.noorshaikh.in/blog) with Next.js.
 
 `TypeScript` · `React` · `Next.js` · `Vercel`
 
