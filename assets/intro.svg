@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="68" viewBox="0 0 1000 68">
+<title>Hi, I’m Noor. I build for the web and mobile.</title>
+<style>
+text{font:600 29px Consolas,monospace;fill:#544098}
+@media(prefers-color-scheme:dark){text{fill:#c8baff}}
+@media(prefers-reduced-motion:no-preference){
+#reveal{animation:type 9s steps(44,end) infinite}
+#caret{animation:move 9s steps(44,end) infinite,blink 1s steps(2,end) infinite}
+@keyframes type{0%{width:0}35%,97%{width:792px}100%{width:0}}
+@keyframes move{0%{transform:translateX(0)}35%,97%{transform:translateX(792px)}100%{transform:translateX(0)}}
+@keyframes blink{50%{opacity:0}}}
+</style>
+<clipPath id="line"><rect id="reveal" width="792" height="68"/></clipPath>
+<g transform="translate(100 0)">
+<text y="44" textLength="792" lengthAdjust="spacingAndGlyphs" clip-path="url(#line)">Hi, I’m Noor. I build for the web and mobile.</text>
+<rect id="caret" transform="translate(792 0)" y="18" width="4" height="32" fill="#e98160"/>
+</g></svg>

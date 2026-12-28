@@ -81,10 +81,10 @@ def render(today, count, stars, data):
                ("Longest streak", "1 day" if longest == 1 else f"{longest} days"), ("Public repos", count)]
     breakdown = [("commits", "totalCommitContributions"), ("PRs", "totalPullRequestContributions"),
                  ("issues", "totalIssueContributions"), ("reviews", "totalPullRequestReviewContributions")]
-    details = [f"{data[key]:,} {name[:-1] if data[key] == 1 else name}" for name, key in breakdown if key in data]
+    details = [f"{data[key]:,} {name[:-1] if data[key] == 1 else name}" for name, key in breakdown if data.get(key, 0)]
     if stars:
         details.append("1 star earned" if stars == 1 else f"{stars:,} stars earned")
-    height = 318 if details else 268
+    height = 320
     title = ", ".join(f"{name}: {value}" for name, value in metrics)
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{height}" viewBox="0 0 1000 {height}" font-family="Segoe UI,Arial,sans-serif">',
@@ -114,9 +114,11 @@ def render(today, count, stars, data):
         parts.append(f'<rect x="{45 + i*17.25}" y="{212-h}" width="12" height="{h}" '
                      f'rx="3" fill="{color}"><title>{period}: {value}</title></rect>')
         offset += len(week)
-    label(45, 244, start)
+    label(45, 244, start.strftime("%d %b %Y"))
     label(500, 244, "Weekly contributions", anchor="middle")
-    label(955, 244, today, anchor="end")
+    label(955, 244, today.strftime("%d %b %Y"), anchor="end")
+    parts.append('<path d="M45 264H955" stroke="#35415e"/>')
+    label(955, 299, f"Updated {today:%d %b %Y} UTC", 18, "#73dece", anchor="end")
     if details:
         label(500, 292, "   ·   ".join(details), 21, "#fff8f0", anchor="middle")
     return "\n".join(parts + ["</svg>", ""])

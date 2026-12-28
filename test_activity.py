@@ -35,6 +35,12 @@ class ProfileTests(unittest.TestCase):
     def test_quiet_year(self):
         self.assertIn("Active days: 0", self.card()[0].text)
 
+    def test_refresh_date_and_empty_counts(self):
+        self.data["totalIssueContributions"] = 0
+        text = " ".join(self.card().itertext())
+        self.assertIn("Updated 01 Mar 2024 UTC", text)
+        self.assertNotIn("0 issues", text)
+
     def test_missing_day(self):
         self.days.pop(100)
         with self.assertRaises(ValueError):
@@ -45,5 +51,5 @@ class ProfileTests(unittest.TestCase):
         for link in re.findall(r"\]\(([^)]+)\)", readme):
             if ":" not in link:
                 self.assertTrue(Path(link).is_file(), link)
-        for name in ("mumbai", "activity"):
+        for name in ("mumbai", "intro", "activity", "snake", "insights", "trophies", "quote"):
             self.assertTrue(ET.parse(f"assets/{name}.svg").getroot().findtext("{*}title"))
