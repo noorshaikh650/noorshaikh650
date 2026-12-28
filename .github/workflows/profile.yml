@@ -1,0 +1,33 @@
+name: Refresh profile
+on:
+  push:
+    paths: ['README.md', '.github/workflows/profile.yml', 'activity.py', 'test_activity.py', 'batch_cost.py', 'test_batch_cost.py', 'assets/mumbai.svg']
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: profile-refresh
+jobs:
+  refresh:
+    if: github.repository == 'noorshaikh650/noorshaikh650' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check profile and batch calculator
+        run: |
+          python3 -m unittest -v
+          python3 batch_cost.py 1000 12 8 10
+      - name: Build public activity card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 activity.py
+      - name: Publish changed card
+        run: |
+          git add assets/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh GitHub activity card"
+          git push

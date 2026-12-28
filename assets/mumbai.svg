@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="268" viewBox="0 0 1000 268" role="img" aria-labelledby="name desc">
+<title id="name">NoorAlam Shaikh • Personal projects</title>
+<desc id="desc">Mumbai’s Sea Link against a coral sunset. A light travels across the bridge.</desc>
+<defs>
+ <clipPath id="frame"><rect width="1000" height="268" rx="20"/></clipPath>
+ <radialGradient id="sky" cx="79%" cy="75%" r="48%" gradientTransform="translate(0 -1.5) scale(1 3)">
+ <stop stop-color="#ff956f"/><stop offset=".32" stop-color="#ae5279"/><stop offset=".65" stop-color="#393566"/><stop offset="1" stop-color="#101831"/></radialGradient>
+ <linearGradient id="fade"><stop offset=".52" stop-color="#101831"/><stop offset=".65" stop-color="#101831" stop-opacity="0"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff1b4"/><stop offset="1" stop-color="#ff836d"/></linearGradient>
+ <pattern id="windows" width="9" height="12" patternUnits="userSpaceOnUse"><path d="M2 3h3" stroke="#ffc093" stroke-width="2"/></pattern>
+ <path id="city" d="M480 212v-42h36v-17h16v-32h17v46h12v-30h21v45h17v-26h14v24h36v-12h23v19h30v-14h25v10h47v-13h14v14h47v-22h17v-21h11v29h12v-50h7v-10h9v10h7v45h12v-22h19v-31h5V94h4V82h3v12h5v18h5v45h8v-24h26v79Z"/>
+ <style>@media (prefers-reduced-motion: no-preference){#light{animation:cross 9s ease-in-out infinite}@keyframes cross{0%{transform:translateX(-64px);opacity:0}20%,75%{opacity:1}100%{transform:translateX(363px);opacity:0}}}</style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="268" fill="url(#sky)"/>
+<g fill="#ffe9da"><circle cx="613" cy="53" r="1.8"/><circle cx="718" cy="30" r="1"/><circle cx="864" cy="52" r="1.6"/><circle cx="931" cy="26" r="1"/><path d="M904 60l1 5 5 1-5 1-1 5-1-5-5-1 5-1Z"/></g>
+<circle cx="748" cy="143" r="61" fill="url(#sun)"/>
+<path stroke="#ffb58f" stroke-width="2" d="M696 148h87m-95 8h130m-124 8h105m-88 7h95"/>
+<use href="#city" fill="#39305c"/><use href="#city" fill="url(#windows)" opacity=".52"/>
+<path fill="#191e40" d="M0 210h1000v58H0z"/>
+<path stroke="#53507d" stroke-width="2" d="M511 221h117m18 13h38m134-16h87m-30 9h110m-81 22h46m-315-3h-53m102 11h38m128-18h41"/>
+<path stroke="#f09989" stroke-width="2.5" d="M691 214h98m-81 6h50m12 0h32m-72 7h45m-72 6h48m-20 7h35m-26 8h11"/>
+<g transform="translate(670 0)">
+<path stroke="#ffe4cb" stroke-width="1.35" fill="none" d="M-68 186L0 68 68 186M-59 186L0 77 59 186M-50 186L0 86 50 186M-41 186L0 95 41 186M-32 186L0 104 32 186M-23 186L0 113 23 186M-14 186L0 122 14 186"/>
+<path d="M-11 213L-3 61H3L11 213H5L0 116L-5 213Z" fill="#101937" stroke="#f7b18e" stroke-width="1.6"/>
+<circle cy="58" r="2.7" fill="#ffbb90"/></g>
+<g transform="translate(815 0)">
+<path stroke="#ffe4cb" stroke-width="1.35" fill="none" d="M-68 186L0 68 68 186M-59 186L0 77 59 186M-50 186L0 86 50 186M-41 186L0 95 41 186M-32 186L0 104 32 186M-23 186L0 113 23 186M-14 186L0 122 14 186"/>
+<path d="M-11 213L-3 61H3L11 213H5L0 116L-5 213Z" fill="#101937" stroke="#f7b18e" stroke-width="1.6"/>
+<circle cy="58" r="2.7" fill="#ffbb90"/></g>
+<path d="M498 178Q610 186 670 186H815Q922 185 1010 169" fill="none" stroke="#111731" stroke-width="8"/>
+<path d="M498 174Q610 182 670 182H815Q922 181 1010 165" fill="none" stroke="#ffd199" stroke-width="2"/>
+<path stroke="#111731" stroke-width="6" d="M560 182v30m44-28v29m77-26v27m204-31v30m63-37v36"/>
+<circle id="light" cx="610" cy="181" r="3.5" fill="white"/>
+<rect width="1000" height="268" fill="url(#fade)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<g transform="translate(48 48)" fill="none" stroke="#ffb88f" stroke-width="2"><path d="M0 0a8 8 0 1 1 16 0q0 5-8 13Q0 5 0 0Z"/><circle cx="8" r="2"/></g>
+<text x="77" y="56" font-size="16" font-weight="600" letter-spacing="3" fill="#ffc398">MUMBAI, INDIA</text>
+<text x="44" y="137" font-size="60" font-weight="700" letter-spacing="-2" fill="#fff8f0">NoorAlam Shaikh</text>
+<text x="48" y="185" font-size="25" fill="#e2ddfa">Personal projects · Web, mobile &amp; tools</text>
+<path d="M49 219h46" stroke="#ffab88" stroke-width="4" stroke-linecap="round"/>
+</g></g></svg>
