@@ -10,12 +10,21 @@ query($start: DateTime!, $end: DateTime!, $after: String) {
   user(login: "noorshaikh650") {
     repositories(first: 100, after: $after, privacy: PUBLIC, ownerAffiliations: [OWNER]) {
       totalCount
-      nodes { isFork stargazerCount }
+      nodes {
+        name isFork stargazerCount
+        languages(first: 50, orderBy: {field: SIZE, direction: DESC}) {
+          edges { size node { name } }
+        }
+      }
       pageInfo { hasNextPage endCursor }
     }
     contributionsCollection(from: $start, to: $end) {
       totalCommitContributions totalPullRequestContributions
       totalIssueContributions totalPullRequestReviewContributions
+      commitContributionsByRepository(maxRepositories: 100) {
+        repository { nameWithOwner isPrivate isFork }
+        contributions { totalCount }
+      }
       contributionCalendar {
         totalContributions
         weeks { contributionDays { date contributionCount } }
@@ -29,6 +38,7 @@ def fetch(today):
     start = today - dt.timedelta(days=364)
     variables = dict(start=f"{start}T00:00:00Z", end=f"{today}T23:59:59Z", after=None)
     stars = 0
+    languages = {}
     while True:
         request = Request("https://api.github.com/graphql",
             data=json.dumps(dict(query=QUERY, variables=variables)).encode(),
@@ -41,7 +51,13 @@ def fetch(today):
         user = result["data"]["user"]
         repos = user["repositories"]
         stars += sum(r["stargazerCount"] for r in repos["nodes"] if not r["isFork"])
+        for repo in repos["nodes"]:
+            if not repo["isFork"]:
+                for edge in repo["languages"]["edges"]:
+                    name = edge["node"]["name"]
+                    languages[name] = languages.get(name, 0) + edge["size"]
         if not repos["pageInfo"]["hasNextPage"]:
+            user["contributionsCollection"]["languages"] = languages
             return repos["totalCount"], stars, user["contributionsCollection"]
         variables["after"] = repos["pageInfo"]["endCursor"]
 
@@ -108,5 +124,8 @@ def render(today, count, stars, data):
 
 if __name__ == "__main__":
     today = dt.datetime.now(dt.timezone.utc).date()
-    card = render(today, *fetch(today))
+    from dashboard import build
+    count, stars, data = fetch(today)
+    card = render(today, count, stars, data)
+    build(today, data)
     Path(__file__).with_name("assets").joinpath("activity.svg").write_text(card, encoding="utf-8")
