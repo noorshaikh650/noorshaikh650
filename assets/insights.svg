@@ -4,22 +4,22 @@
 <path d="M500 24v200" stroke="#364265"/>
 <text x="38" y="88" font-size="20" fill="#fdf6ed" text-anchor="start">HTML</text>
 <rect x="227" y="75" width="142" height="12" rx="6" fill="#344061"/>
-<rect x="227" y="75" width="64.85" height="12" rx="6" fill="#ffb58a"/>
-<text x="466" y="88" font-size="19" fill="#dedbf7" text-anchor="end">45.7%</text>
+<rect x="227" y="75" width="59.08" height="12" rx="6" fill="#ffb58a"/>
+<text x="466" y="88" font-size="19" fill="#dedbf7" text-anchor="end">41.6%</text>
 <text x="38" y="129" font-size="20" fill="#fdf6ed" text-anchor="start">CSS</text>
 <rect x="227" y="116" width="142" height="12" rx="6" fill="#344061"/>
-<rect x="227" y="116" width="40.24" height="12" rx="6" fill="#b4a3ff"/>
-<text x="466" y="129" font-size="19" fill="#dedbf7" text-anchor="end">28.3%</text>
-<text x="38" y="170" font-size="20" fill="#fdf6ed" text-anchor="start">JavaScript</text>
+<rect x="227" y="116" width="36.66" height="12" rx="6" fill="#b4a3ff"/>
+<text x="466" y="129" font-size="19" fill="#dedbf7" text-anchor="end">25.8%</text>
+<text x="38" y="170" font-size="20" fill="#fdf6ed" text-anchor="start">Python</text>
 <rect x="227" y="157" width="142" height="12" rx="6" fill="#344061"/>
-<rect x="227" y="157" width="23.73" height="12" rx="6" fill="#73dece"/>
-<text x="466" y="170" font-size="19" fill="#dedbf7" text-anchor="end">16.7%</text>
-<text x="38" y="211" font-size="20" fill="#fdf6ed" text-anchor="start">Python</text>
+<rect x="227" y="157" width="27.68" height="12" rx="6" fill="#73dece"/>
+<text x="466" y="170" font-size="19" fill="#dedbf7" text-anchor="end">19.5%</text>
+<text x="38" y="211" font-size="20" fill="#fdf6ed" text-anchor="start">JavaScript</text>
 <rect x="227" y="198" width="142" height="12" rx="6" fill="#344061"/>
-<rect x="227" y="198" width="13.18" height="12" rx="6" fill="#ff92b4"/>
-<text x="466" y="211" font-size="19" fill="#dedbf7" text-anchor="end">9.3%</text>
+<rect x="227" y="198" width="18.58" height="12" rx="6" fill="#ff92b4"/>
+<text x="466" y="211" font-size="19" fill="#dedbf7" text-anchor="end">13.1%</text>
 <text x="534" y="88" font-size="20" fill="#fdf6ed" text-anchor="start">noorshaikh650</text>
-<text x="955" y="88" font-size="21" fill="#b4a3ff" text-anchor="end">10</text>
+<text x="955" y="88" font-size="21" fill="#b4a3ff" text-anchor="end">11</text>
 <text x="534" y="129" font-size="20" fill="#fdf6ed" text-anchor="start">ddrnazre</text>
 <text x="955" y="129" font-size="21" fill="#b4a3ff" text-anchor="end">1</text>
 </svg>
