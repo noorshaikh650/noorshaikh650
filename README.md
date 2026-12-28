@@ -11,9 +11,13 @@
 
 ## About me
 
+<img align="right" width="20%" src="assets/noor-portrait.png" alt="Illustrated portrait of NoorAlam Shaikh with Mumbai’s Sea Link at sunset">
+
 I’m an **Information Technology Analyst at Tata Consultancy Services (TCS)** in Mumbai. My background is in backend engineering and conversational AI. I studied computer engineering at the University of Mumbai and joined TCS in 2019.
 
 Outside work, I explore AI agents and write about personal finance in India. I’m especially interested in how small businesses keep track of orders, costs and payments.
+
+<br clear="right">
 
 ## Personal projects
 
